@@ -37,9 +37,9 @@ Part 1 to 3 are basic topics, while Part 4 and Part 5 are intermediate level.
    **Description**: learn about scaling, HA and B/G deployment  
    **Duration**: 30 mins  
    **Outcome**: trainee expected to learn how to scale application up or down manually, configure Autoscaler, do blue-green deployment and 4 levels of HA provided by PCF  
-4.  Get deployment feedback, metrics & 12 fators apps
-   **Description**: check app logs, learn the basic usage of PCF metrics, concept of 12 factors apps
-   **Duration**: 30 mins
+4.  Get deployment feedback, metrics & 12 fators apps   
+   **Description**: check app logs, learn the basic usage of PCF metrics, concept of 12 factors apps   
+   **Duration**: 30 mins   
    **Outcome**: trainee expected to understand metrics system and how to check app logs. trainee expected to understand the concept & best practices of 12 factors Apps.
 
 5. Integration with external services  

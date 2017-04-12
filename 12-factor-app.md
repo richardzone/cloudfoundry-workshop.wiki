@@ -9,6 +9,8 @@ In the modern era, software is commonly delivered as a service: called web apps,
 
 The twelve-factor methodology can be applied to apps written in any programming language, and which use any combination of backing services (database, queue, memory cache, etc).
 
+Reference: [https://12factor.net/](https://12factor.net/)
+
 ---
 I. Codebase
 One codebase tracked in revision control, many deploys

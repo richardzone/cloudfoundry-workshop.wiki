@@ -24,3 +24,6 @@ Pivotal CF is a Pivotal branded installation of cloudfoundry on your own infrast
 Pivotal Web Services is a Pivotal's hosted Cloudfoundry for people and companies who want to develop cloudfoundry applications but don't want to operate and manage their own infrastructure and cloudfoundry installation.
 
 [https://run.pivotal.io/](https://run.pivotal.io/)
+
+## How PCF Differs from CF
+![difference](https://docs.pivotal.io/pivotalcf/1-10/customizing/images/pcf-commercialization.png "PCF VS CF")

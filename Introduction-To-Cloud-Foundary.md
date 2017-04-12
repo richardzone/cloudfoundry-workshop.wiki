@@ -4,8 +4,12 @@
    **Outcome**: trainee expected to have PWS account, and have cf CLI tool ready.  
 
 ---
+# Concepts
+## The Industry-Standard Cloud Platform
+![cloud platform](https://docs.pivotal.io/pivotalcf/1-10/concepts/images/power-of-platform.png "industry standard platforms")
 
-# Concepts: CF, PCF, PWS
+Cloud platforms represent the next step in the evolution of IT, enabling you to focus exclusively on your applications and data without worrying about underlying infrastructure.
+
 ## CF(Cloud Foundary)
 Cloud Foundry is an open source Platform as a Service (PaaS) that provides you with a choice of clouds, developer frameworks, and application services. Cloud Foundry is mainly focused on PaaS and it is available for deployment on top of any cloud providers such as AWS, Azure and OpenStack.
 
@@ -27,3 +31,8 @@ Pivotal Web Services is a Pivotal's hosted Cloudfoundry for people and companies
 
 ## How PCF Differs from CF
 ![difference](https://docs.pivotal.io/pivotalcf/1-10/customizing/images/pcf-commercialization.png "PCF VS CF")
+
+# Architecture of Cloud Foundary
+
+
+

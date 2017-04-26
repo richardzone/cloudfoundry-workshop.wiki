@@ -12,7 +12,7 @@
     Look for `urls: spring-music-XXX-XXX.cfapps.io` in `cf push` command output, then open that URL in your browser.
 4. Delete the app to save your money:
     ```
-    cf delete -fr spring-music
+    cf delete -r spring-music
     ```
 5. All done!
 

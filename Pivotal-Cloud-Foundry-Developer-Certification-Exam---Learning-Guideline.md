@@ -16,4 +16,4 @@ This guideline is based on **[Pivotal Cloud Foundry Developer v1.7 - Exam](https
 - Service Broker
 - **Continuous Delivery**
 - Route Service
-- ** [Cloud native application design](https://docs.cloudfoundry.org/devguide/deploy-apps/prepare-to-deploy.html) & [12-factor apps](http://12factor.net/) **
+- **[Cloud native application design](https://docs.cloudfoundry.org/devguide/deploy-apps/prepare-to-deploy.html) & [12-factor apps](http://12factor.net/)**

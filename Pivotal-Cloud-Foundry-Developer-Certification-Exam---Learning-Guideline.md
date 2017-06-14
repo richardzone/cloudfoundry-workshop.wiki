@@ -1,7 +1,7 @@
-This guideline is based on **[Pivotal Cloud Foundry Developer v1.7 - Exam](https://academy.pivotal.io/confirm-course?courseid=EDU-1120-PCF)**.
+This guideline is based on **[Pivotal Cloud Foundry Developer v1.7 - Exam](https://academy.pivotal.io/confirm-course?courseid=EDU-1120-PCF)**. Important topics are marked in **bold text**.
 
 - Introduction
-- **Push to the cloud**
+- **Deploy to Cloud Foundry**
 - **Logging, Scale and HA**
 - **Services**
 - **Manifest**
